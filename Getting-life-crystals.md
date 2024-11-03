@@ -1,6 +1,6 @@
 # **Getting life crystals**
 
-There are currently 16 health crystals in this mod (1 of which is healthbreaker). And each is acquired differently. Some easier, some harder.
+There are currently 21 health crystals in this mod (1 of which is healthbreaker). And each is acquired differently. Some easier, some harder.
 
 
 
@@ -83,12 +83,27 @@ Made from the life crystal, gold life crystal, diamond life crystal, netherite l
 
 ![heart of many hearts recipe](https://github.com/user-attachments/assets/6f8ad811-b02c-4f41-81c2-8cb5a92501c1)
 
-4. Magic life crystal:
-Made from 4 enchantement books, 4 lapis lazuli and lapis life crystal. Only usable during new moon!:
+4. Magic life crystal: Made from 4 enchantement books, 4 lapis lazuli and lapis life crystal. Only usable during new moon!
 
 ![magic life crystal recipe](https://github.com/user-attachments/assets/23759afb-d61e-448e-8861-bfdcf3b000aa)
 
-5. Healthbreaker:
+5. Heart of Knowledge: Made from 4 experience bottles, 4 emeralds and emerald life crystal. Only usable when player has 30+ experience and consumes 15 xp on usage!
+
+![heart of knowledge recipe](https://github.com/user-attachments/assets/c37e6d1f-adf2-49d8-a1f1-fa51ef285b03)
+
+6. Heart of the end: Made from 4 eyes of ender, 4 amethyst crystals and amethyst life crystal. Only usable when player has levitation effect!
+
+![heart of the end](https://github.com/user-attachments/assets/6d5b36a8-12a0-4bd9-a709-7f63068eb8ea)
+
+7. Heart of souls: Made from 4 soul soil blocks, 4 diamonds and diamond life crystal. Only usable when player is inside blocks (fully)!
+
+![heart of souls](https://github.com/user-attachments/assets/09da031f-19ad-459e-8e85-95ea2f31a8b0)
+
+8. Heart of the nether: Made from 4 nether bricks, 4 netherite scrap and heart of fire. Only usable when player is in lava!
+
+![heart of the nether](https://github.com/user-attachments/assets/934c3b15-7b59-477f-8e39-b124b06f69d2)
+
+9. Healthbreaker:
 Made from 8 iron ingots and coal:
 
 ![Health breaker recipe](https://github.com/user-attachments/assets/1fa9cf61-b1fc-4a0e-be05-2e590fed24d1)
