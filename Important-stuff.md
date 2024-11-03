@@ -6,4 +6,4 @@
 * Getting them from bosses
 * Crafting them
 
-2. Currently, your health caps at 10 additional hearts. It will be changed to 20 in update 1.2.0
+2. Starting from version 1.2.0 , your health caps at 20 additional hearts.
