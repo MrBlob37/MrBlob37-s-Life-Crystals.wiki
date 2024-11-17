@@ -76,7 +76,8 @@ Made from the diamond life crystal, netherite ingot and netherite upgrade
 Made from the golden life crystal, 3 red diamonds and 5 gold ingots
 
 ![red diamond recipe](https://github.com/user-attachments/assets/17f06c77-f88a-42cf-a6a9-118fdd265b2a)
-![royal heart recipe](https://github.com/user-attachments/assets/371dbc30-4dc2-4977-bcf1-3e4411176765)
+![royal heart recipe](https://github.com/user-attachments/assets/407b3036-73e0-4044-a147-c6d58739f742)
+
 
 3. Heart of many lives:
 Made from the life crystal, gold life crystal, diamond life crystal, netherite life crystal, 2 red diamonds, 2 diamonds and a nether star:
