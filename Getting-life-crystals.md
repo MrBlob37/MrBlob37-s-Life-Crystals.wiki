@@ -104,8 +104,11 @@ Made from the life crystal, gold life crystal, diamond life crystal, netherite l
 
 ![heart of the nether](https://github.com/user-attachments/assets/934c3b15-7b59-477f-8e39-b124b06f69d2)
 
-9. Healthbreaker:
-Made from 8 iron ingots and coal:
+9. Heart of the overworld: Made from 4 buckets of water, 4 emeralds and diamond life crystal. Only usable when player is in water!
+
+![overworld crystal recipe](https://github.com/user-attachments/assets/e054e016-1c21-4afe-89fc-bbfcb337a340)
+
+10. Healthbreaker: Made from 8 iron ingots and coal:
 
 ![Health breaker recipe](https://github.com/user-attachments/assets/1fa9cf61-b1fc-4a0e-be05-2e590fed24d1)
 
