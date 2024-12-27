@@ -1,4 +1,4 @@
-Starting from update 1.3, you can make your own addons for this mod!
+Starting from update 1.3 (not out yet), you can make your own addons for this mod!
 
 All you need is:
 
