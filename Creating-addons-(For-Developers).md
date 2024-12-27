@@ -2,7 +2,7 @@ Starting from update 1.3 (not out yet), you can make your own addons for this mo
 
 All you need is:
 
-1) MCreator app with "attributes" plugin instaled
+1) [MCreator app](https://mcreator.net/about) with ["attributes" plugin](https://mcreator.net/plugin/93380/plugin-damage-source-plugin-forge-1192) instaled
 2) Some time and patience
 
 
