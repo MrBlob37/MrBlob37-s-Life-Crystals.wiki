@@ -36,3 +36,7 @@ You can also add your own changes to the procedure. (For example: a condition re
 ![Screenshot 2024-12-27 094551](https://github.com/user-attachments/assets/69a9d073-bd95-4cc2-9cf0-1611b316546a)
 
 Congrats! Now you have a working life crystal!
+
+5. When finished making addon, go to workspace settings - external APIs and add mod dependencies as mod ids: ("life_crystals" and other ids if needed)
+
+![Screenshot 2024-12-27 101543](https://github.com/user-attachments/assets/70d50607-f29b-4aaf-9bf1-f147c030158a)
