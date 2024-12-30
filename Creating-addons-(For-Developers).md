@@ -26,7 +26,7 @@ We'll start with the life crystal.
 Now we'll make a procedure:
 
 3. Copy the procedure from the image: (you can also install the procedure file from the github releases)
-![Screenshot 2024-12-30 143032](https://github.com/user-attachments/assets/3aa4421e-1639-4ba8-bbc6-8c3fa5b5f271)
+![Screenshot 2024-12-30 143148](https://github.com/user-attachments/assets/e88777ba-e314-4d0c-8955-bfe2ccf546ec)
 Instead of the hash symbol you need to use number from 1 to 50: (if you use other numbers the healthbreaker won't be able to reset the crystal)
 
 You can also add your own changes to the procedure. (For example: a condition required to use the life crystal)
