@@ -108,7 +108,16 @@ Made from the life crystal, gold life crystal, diamond life crystal, netherite l
 
 ![overworld crystal recipe](https://github.com/user-attachments/assets/e054e016-1c21-4afe-89fc-bbfcb337a340)
 
-10. Healthbreaker: Made from 8 iron ingots and coal:
+10. Heart of thunder: Made from 9 pieces of thunder, which are acquired when a mob is hit by lighting:
+
+![heart of thunder recipe](https://github.com/user-attachments/assets/0f960104-60b1-40d6-bafa-bb61820e027c)
+
+11. Heart of rain: Made from 4 buckets of whater, 4 blocks of ice and a diamond life crystal:
+
+![Rain life crystal recipe](https://github.com/user-attachments/assets/3ec58939-5f7f-4954-a95f-cd7b9bd6821c)
+
+
+12. Healthbreaker: Made from 8 iron ingots and coal:
 
 ![Health breaker recipe](https://github.com/user-attachments/assets/1fa9cf61-b1fc-4a0e-be05-2e590fed24d1)
 
