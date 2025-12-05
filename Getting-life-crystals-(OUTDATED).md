@@ -1,3 +1,5 @@
+Outdated starting from version 2.0 of the mod!
+
 # **Getting life crystals**
 
 There are currently 21 health crystals in this mod (1 of which is healthbreaker). And each is acquired differently. Some easier, some harder.
