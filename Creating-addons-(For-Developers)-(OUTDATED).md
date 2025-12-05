@@ -1,3 +1,5 @@
+THIS PART IS OUTDATED! I'm currently working on remaking this tutorial for 2.0 version! Thank you for your patience :)
+
 Starting from update 1.3, you can make your own addons for this mod!
 
 All you need is:
