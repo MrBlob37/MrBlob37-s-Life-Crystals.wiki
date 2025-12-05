@@ -1,4 +1,4 @@
 # Welcome to the MrBlob37's Life Crystals wiki!
 
 
-Here you can find every how and why of this mod
+This wiki will only be used for addon creation tutorial! The real wiki was moved ingame starting from version 2.0!
