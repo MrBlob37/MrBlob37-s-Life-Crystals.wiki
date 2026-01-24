@@ -1,4 +1,4 @@
-Outdated starting from version 2.0 of the mod!
+Starting from version 2.0 the documentation was moved into the mod!
 
 # **Getting life crystals**
 
